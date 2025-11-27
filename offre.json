@@ -1,0 +1,18 @@
+{
+  "nom": "Sèche 10 Semaines",
+  "prix": "29€ one-time",
+  "promesse": "Perds 8-12kg en 10 semaines avec app suivi IA",
+  "cible": "Hommes/Femmes 25-45 ans, 10-25kg à perdre",
+  "structure": [
+    {"semaine":1, "theme":"Habitudes de base", "resultat":"-1.5kg"},
+    {"semaine":2, "theme":"Déficit calorique", "resultat":"-2kg"},
+    {"semaine":3, "theme":"Entraînement HIIT", "resultat":"-2.5kg"},
+    {"semaine":4, "theme":"Recomposition", "resultat":"-2kg"},
+    {"semaine":5, "theme":"Phase critique", "resultat":"-2kg"},
+    {"semaine":6, "theme":"Optimisation métabolisme", "resultat":"-1.5kg"},
+    {"semaine":7, "theme":"Stabilisation", "resultat":"-1kg"},
+    {"semaine":8, "theme":"Reverse diet", "resultat":"0kg"},
+    {"semaine":9, "theme":"Consolidation", "resultat":"-0.5kg"},
+    {"semaine":10,"theme":"Routine maintenance", "resultat":"0kg"}
+  ]
+}
